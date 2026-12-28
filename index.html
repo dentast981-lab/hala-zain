@@ -1,10 +1,12 @@
-<!DOCTYPE html>
+OCTYPE html><!D
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>منصة مس هالة زين | التاريخ للمرحلة الإعدادية</title>
 <link href="https://googleapis.com" rel="stylesheet">
+<script src="https://gstatic.com"></script>
+<script src="https://gstatic.com"></script>
 <style>
 :root{--bg:#070d19;--card:#0f172a;--card2:#1e293b;--gold:#f59e0b;--gold2:#fbbf24;--blue:#38bdf8;--green:#22c55e;--red:#ef4444;--txt:#f8fafc;--mut:#94a3b8}
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif;user-select:none}
@@ -32,7 +34,7 @@ nav{display:flex;gap:7px;flex-wrap:wrap}
 .tab.active{background:var(--gold);color:#000;border-color:var(--gold)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid #1e293b;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
-.cpost{height:145px;background:#1e293b;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #334155}
+.cpost{height:155px;background:#1e293b;position:relative;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #334155}
 .cpost img{width:100%;height:100%;object-fit:cover}
 .gtag{position:absolute;top:10px;right:10px;background:#0f172a;color:var(--blue);border:1px solid var(--blue);padding:2px 8px;border-radius:10px;font-size:11px}
 .stag{position:absolute;top:10px;left:10px;background:#0f172a;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:800}
@@ -45,7 +47,7 @@ nav{display:flex;gap:7px;flex-wrap:wrap}
 .fg input,.fg select{width:100%;padding:8px;border-radius:8px;border:1px solid #334155;background:var(--bg);color:#fff;font-size:13px}
 .r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:999;justify-content:center;align-items:center;padding:12px;overflow-y:auto}
-.mbox{background:var(--card);border:1px solid var(--gold);border-radius:16px;padding:20px;width:100%;max-width:780px;position:relative;max-height:90vh;overflow-y:auto}
+.mbox{background:var(--card);border:1px solid var(--gold);border-radius:16px;padding:20px;width:100%;max-width:800px;position:relative;max-height:90vh;overflow-y:auto}
 .close{position:absolute;top:10px;left:15px;background:none;border:none;color:var(--mut);font-size:24px;cursor:pointer}
 .vwrap{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin:10px 0}
 .vwrap iframe{width:100%;height:100%;border:none}
@@ -66,9 +68,9 @@ footer{background:#050914;border-top:1px solid #1e293b;padding:18px;margin-top:3
 <div class="cine" id="cineIntro" onclick="this.classList.add('hide')"><img src="hala-logo.jpg.jpeg" class="slogo" onerror="this.style.display='none'"><h2 style="color:var(--gold2);margin-top:10px;">منصة مس هالة زين</h2><p style="color:#cbd5e1;font-size:13px;">التاريخ للمرحلة الإعدادية</p><button class="nbtn" style="margin-top:12px;" onclick="document.getElementById('cineIntro').classList.add('hide')">تخطي ⏭️</button></div>
 <div class="maint" id="maintScreen"><div class="box"><h2 style="color:var(--gold2);margin-bottom:10px;">🛠️ المنصة تحت الصيانة</h2><p style="font-size:13px;margin-bottom:15px;">سنعود للعمل خلال دقائق — شركة Dentest</p><button class="nbtn" onclick="openM('authModal')">دخول الإدارة 🔐</button></div></div>
 <div class="shield" id="focusShield"><h2 style="color:var(--red);margin-bottom:10px;">🛡️ المحتوى محمي</h2><button class="gbtn" onclick="document.getElementById('focusShield').style.display='none'">رجوع للمحتوى</button></div>
-<header><div class="brand"><img src="hala-logo.jpg.jpeg" class="slogo" onerror="this.style.display='none'"><div><h2>منصة مس هالة زين</h2><span>التاريخ · المرحلة الإعدادية</span></div></div><nav><button class="nbtn" onclick="goSec('coursesSec')">الباقات</button><button class="nbtn" onclick="openM('parentModal')">ولي الأمر 👨‍👩‍👦</button><button class="gbtn" id="authBtn" onclick="openM('authModal')">تسجيل الدخول / حساب جديد 👤</button></nav></header>
-<section class="hero"><img src="hala-logo.jpg.jpeg" class="slogo" onerror="this.style.display='none'"><h1>افهم التاريخ وتفوّق مع <span>مس هالة زين</span></h1><p>شرح مبسط لمنهج التاريخ وحل تدريبات كتاب الامتحان، مع حصص محمية واختبارات إلكترونية وتقارير لولي الأمر.</p><button class="gbtn" style="padding:10px 22px;font-size:14px;" onclick="openM('authModal')">ابدأ الآن 🚀</button></section>
-<section class="sec" id="coursesSec"><h2 class="stitle">الباقات والكورسات المتاحة</h2><div class="tabs"><button class="tab active" onclick="fGrade('all',this)">الكل</button><button class="tab" onclick="fGrade('1',this)">أولى إعدادي</button><button class="tab" onclick="fGrade('2',this)">تانية إعدادي</button><button class="tab" onclick="fGrade('3',this)">تالتة إعدادي</button></div><div class="grid" id="cGrid"></div></section>
+<header><div class="brand"><img src="hala-logo.jpg.jpeg" class="slogo" onerror="this.style.display='none'"><div><h2>منصة مس هالة زين</h2><span>التاريخ · المرحلة الإعدادية</span></div></div><nav><button class="nbtn" onclick="goSec('coursesSec')">الباقات</button><button class="nbtn" onclick="openM('parentModal')">ولي الأمر 👨‍👩‍👦</button><button class="gbtn" id="authBtn" onclick="smartAuthClick()">تسجيل الدخول / حساب جديد 👤</button></nav></header>
+<section class="hero"><img src="hala-logo.jpg.jpeg" class="slogo" onerror="this.style.display='none'"><h1>افهم التاريخ وتفوّق مع <span>مس هالة زين</span></h1><p>شرح مبسط لمنهج التاريخ وحل تدريبات كتاب الامتحان، مع حصص محمية واختبارات إلكترونية وتقارير لولي الأمر.</p><button class="gbtn" style="padding:10px 22px;font-size:14px;" onclick="smartAuthClick()">ابدأ الآن 🚀</button></section>
+<section class="sec" id="coursesSec"><h2 class="stitle">الباقات والكورسات المتاحة</h2><div class="tabs"><button class="tab active" onclick="fGrade('all',this)">الكل</button><button class="tab" onclick="fGrade('1',this)">أولى إعدادي</button><button class="tab" onclick="fGrade('2',this)">تانية إعدادي</button><button class="tab" onclick="fGrade('3',this)">تالتة إعدادي</button></div><div class="grid" id="cGrid"><p style="text-align:center;color:var(--mut);grid-column:1/-1;">جاري تحميل الباقات...</p></div></section>
 <section class="sec"><h2 class="stitle">تقرير الأداء والدرجات 📊</h2><div class="box" id="stDash"><p style="text-align:center;color:var(--mut);font-size:13px;">سجل دخولك كطالب لعرض درجاتك وتقرير مستواك.</p></div></section>
 <footer>© 2026 منصة مس هالة زين — تطوير وتأمين شركة DENTEST</footer>
 <button class="bfab" onclick="tBot()">🤖</button>
@@ -77,24 +79,89 @@ footer{background:#050914;border-top:1px solid #1e293b;padding:18px;margin-top:3
 <div class="modal" id="payModal"><div class="mbox" style="max-width:430px;"><button class="close" onclick="closeM('payModal')">×</button><h3 style="color:var(--gold2);margin-bottom:8px;">🔓 تفعيل الاشتراك</h3><p id="pTitle" style="color:var(--blue);font-size:14px;margin-bottom:10px;"></p><div class="fg"><label>1️⃣ أدخل كود بطاقة الشحن:</label><input type="text" id="cInp" placeholder="مثال: HALA-101"></div><button class="bfull" style="background:var(--green);color:#fff;margin-bottom:10px;" onclick="useCode()">تفعيل بالكود فوراً ⚡</button><p style="font-size:12px;color:#cbd5e1;margin-bottom:8px;">2️⃣ أو حوّل على الدعم الفني: <strong id="wDisp" style="color:var(--gold2);"></strong></p><button class="bfull gbtn" onclick="sendPayWA()">إرسال إيصال التحويل واتساب 📲</button></div></div>
 <div class="modal" id="playModal"><div class="mbox"><button class="close" onclick="closeP()">×</button><h3 id="plTitle" style="color:var(--gold2);"></h3><div class="vwrap"><div class="wm" id="wmTxt"></div><iframe id="vFrame" src="" allow="autoplay" allowfullscreen></iframe></div><button class="bfull gbtn" onclick="openQ()">📝 ابدأ الاختبار الإلكتروني</button><div id="qBox" style="display:none;margin-top:12px;background:var(--bg);padding:14px;border-radius:10px;"></div></div></div>
 <div class="modal" id="parentModal"><div class="mbox" style="max-width:450px;"><button class="close" onclick="closeM('parentModal')">×</button><h3 style="color:var(--gold2);margin-bottom:10px;">👨‍👩‍👦 متابعة ولي الأمر</h3><div class="fg"><input type="tel" id="pSearch" placeholder="رقم موبايل الطالب أو ولي الأمر"></div><button class="bfull gbtn" onclick="getParent()">عرض التقرير 📊</button><div id="pRes" style="margin-top:12px;"></div></div></div>
-<div class="modal" id="adminModal"><div class="mbox"><button class="close" onclick="closeM('adminModal')">×</button><h3 style="color:var(--gold2);margin-bottom:12px;">⚙️ لوحة تحكم مس هالة زين</h3><div class="tabs" style="justify-content:flex-start;"><button class="tab active" onclick="swAdm('mC',this)">📚 الباقات (حذف/سعر)</button><button class="tab" onclick="swAdm('aC',this)">➕ إضافة باقة</button><button class="tab" onclick="swAdm('cdT',this)">🎟️ بطاقات الشحن</button><button class="tab" onclick="swAdm('stT',this)">👥 الطلاب</button><button class="tab" onclick="swAdm('spT',this)">💬 البوت</button><button class="tab" onclick="swAdm('setT',this)">🎨 الإعدادات</button></div><div id="adm_mC"><div id="admCList"></div></div><div id="adm_aC" style="display:none;"><div class="fg"><label>اسم الباقة / الحصة:</label><input type="text" id="nTit"></div><div class="r2"><div class="fg"><label>الصف:</label><select id="nGr"><option value="1">أولى إعدادي</option><option value="2">تانية إعدادي</option><option value="3">تالتة إعدادي</option></select></div><div class="fg"><label>السعر (جنيه):</label><input type="number" id="nPr" value="150"></div></div><div class="fg"><label>صورة بوستر الباقة:</label><input type="file" id="nPost" accept="image/*"></div><div class="fg"><label>رابط فيديو Google Drive:</label><input type="text" id="nDrv" placeholder="رابط المشاركة من الدرايف"></div><button class="bfull" style="background:var(--green);color:#fff;" onclick="addC()">نشر الباقة 🚀</button></div><div id="adm_cdT" style="display:none;"><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="gbtn" onclick="genCodes(10)">⚡ توليد 10 أكواد</button><button class="nbtn" onclick="printCards()">🖨️ طباعة بطاقات الشحن</button></div><div id="cList"></div></div><div id="adm_stT" style="display:none;"><div id="admSList"></div></div><div id="adm_spT" style="display:none;"><div id="spList"></div></div><div id="adm_setT" style="display:none;"><div class="fg"><label>تغيير اللوجو:</label><input type="file" accept="image/*" onchange="upLogo(this)"></div><div class="fg"><label>رقم دخول الإدارة:</label><input type="tel" id="aPhSet"></div><div class="fg"><label>كلمة المرور:</label><input type="text" id="aPwSet"></div><div class="fg"><label>رقم الدعم والتحويلات:</label><input type="tel" id="aWaSet"></div><button class="bfull gbtn" onclick="saveSet()">حفظ ✅</button></div></div></div>
+<div class="modal" id="adminModal"><div class="mbox"><button class="close" onclick="closeM('adminModal')">×</button><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;"><h3 style="color:var(--gold2);">⚙️ لوحة تحكم مس هالة زين</h3><button class="mini" style="background:var(--red);" onclick="outAdm()">خروج من الإدارة</button></div><div class="tabs" style="justify-content:flex-start;"><button class="tab active" onclick="swAdm('mC',this)">📚 الباقات (حذف/سعر)</button><button class="tab" onclick="swAdm('aC',this)">➕ إضافة باقة/امتحان</button><button class="tab" onclick="swAdm('cdT',this)">🎟️ بطاقات الشحن</button><button class="tab" onclick="swAdm('stT',this)">👥 الطلاب</button><button class="tab" onclick="swAdm('spT',this)">💬 البوت</button><button class="tab" onclick="swAdm('setT',this)">🎨 الإعدادات</button></div><div id="adm_mC"><div id="admCList"></div></div><div id="adm_aC" style="display:none;"><div class="fg"><label>اسم الباقة أو الحصة:</label><input type="text" id="nTit"></div><div class="r2"><div class="fg"><label>الصف:</label><select id="nGr"><option value="1">أولى إعدادي</option><option value="2">تانية إعدادي</option><option value="3">تالتة إعدادي</option></select></div><div class="fg"><label>السعر (جنيه):</label><input type="number" id="nPr" value="150"></div></div><div class="fg"><label>صورة بوستر الباقة (تظهر للطلاب):</label><input type="file" id="nPost" accept="image/*"></div><div class="fg"><label>رابط فيديو Google Drive:</label><input type="text" id="nDrv" placeholder="رابط المشاركة من الدرايف"></div><div class="fg"><label>سؤال الاختبار الإلكتروني للحصة:</label><input type="text" id="nQ" placeholder="اكتب سؤال الاختبار"></div><div class="r2"><div class="fg"><label>الإجابة الصحيحة:</label><input type="text" id="nA1" placeholder="الاختيار الصحيح"></div><div class="fg"><label>إجابة خاطئة:</label><input type="text" id="nA2" placeholder="اختيار خطأ"></div></div><button class="bfull" style="background:var(--green);color:#fff;" onclick="addC()">نشر أونلاين لكل الطلاب 🚀</button></div><div id="adm_cdT" style="display:none;"><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="gbtn" onclick="genCodes(10)">⚡ توليد 10 أكواد أونلاين</button><button class="nbtn" onclick="printCards()">🖨️ طباعة بطاقات الشحن</button></div><div id="cList"></div></div><div id="adm_stT" style="display:none;"><div id="admSList"></div></div><div id="adm_spT" style="display:none;"><div id="spList"></div></div><div id="adm_setT" style="display:none;"><div class="fg"><label>تغيير اللوجو أونلاين:</label><input type="file" accept="image/*" onchange="upLogo(this)"></div><div class="fg"><label>رقم دخول الإدارة:</label><input type="tel" id="aPhSet"></div><div class="fg"><label>كلمة المرور:</label><input type="text" id="aPwSet"></div><div class="fg"><label>رقم الدعم والتحويلات:</label><input type="tel" id="aWaSet"></div><button class="bfull gbtn" onclick="saveSet()">حفظ ✅</button></div></div></div>
 <div class="modal" id="devModal"><div class="mbox" style="max-width:420px;border-color:var(--blue);"><button class="close" onclick="closeM('devModal')">×</button><h3 style="color:var(--blue);margin-bottom:10px;">💻 لوحة المبرمج (Dentest)</h3><p id="mStat" style="margin-bottom:12px;font-weight:700;"></p><button class="bfull gbtn" onclick="togMaint()">تبديل وضع الصيانة 🛠️</button></div></div>
 <script>
-let adm=JSON.parse(localStorage.getItem('h_adm'))||{ph:'01119632505',pw:'hala2027'},dev={ph:'01096062387',pw:'dentest2027'},isM=localStorage.getItem('h_m')==='1',cLogo=localStorage.getItem('h_lg'),supPh=localStorage.getItem('h_wa')||'01096062387';
-if(cLogo)document.querySelectorAll('.slogo').forEach(i=>{i.src=cLogo;i.style.display='inline-block';});
-if(isM)document.getElementById('maintScreen').style.display='flex';
-let courses=JSON.parse(localStorage.getItem('h_crs'))||[
-  {id:1,gr:'1',tit:'باقة الصف الأول الإعدادي',pr:150,free:false,post:'',vid:'',q:'من موحد القطرين عام 3200 ق.م؟',opts:['الملك مينا','الملك خوفو','الملك أحمس'],ans:0},
-  {id:2,gr:'2',tit:'باقة الصف الثاني الإعدادي',pr:150,free:false,post:'',vid:'',q:'الحرفة السائدة في البادية قبل الإسلام:',opts:['الزراعة','الرعي','الصناعة'],ans:1},
-  {id:3,gr:'3',tit:'باقة الصف الثالث الإعدادي',pr:200,free:false,post:'',vid:'',q:'انتصر العثمانيون على المماليك 1516م في:',opts:['الريدانية','مرج دابق','شبراخيت'],ans:1}
-];
-let codes=JSON.parse(localStorage.getItem('h_cds'))||['HALA-101','HALA-202','HALA-303','HALA-404','HALA-505'].map(c=>({c,u:false,by:''}));
-let tks=JSON.parse(localStorage.getItem('h_tks'))||[],curSt=JSON.parse(localStorage.getItem('h_st'))||null,selId=null,wmT=null;
+const fbConfig = {
+  apiKey: "AIzaSyCJ0f497l-bZEBABt_3YCcXDn9nJASMTV4",
+  authDomain: "firebaseapp.com",
+  databaseURL: "https://firebaseio.com",
+  projectId: "hala-zain",
+  storageBucket: "hala-zain.firebasestorage.app",
+  messagingSenderId: "922131008678",
+  appId: "1:922131008678:web:d89385264b8376f6e87867"
+};
+firebase.initializeApp(fbConfig);
+const db = firebase.database();
+
+let adm = {ph:'01119632505', pw:'hala2027'}, dev = {ph:'01096062387', pw:'dentest2027'}, supPh = '01096062387', isM = false;
+let courses = [], codes = [], tks = [], allSt = [];
+let curSt = JSON.parse(localStorage.getItem('h_st_session')) || null;
+let isAdmIn = localStorage.getItem('h_adm_session') === '1';
+let selId = null, wmT = null;
+
+// مزامنة البيانات لحظياً من سيرفر جوجل Firebase
+db.ref('settings').on('value', snap => {
+  const s = snap.val();
+  if(s){
+    if(s.adm) adm = s.adm;
+    if(s.supPh) supPh = s.supPh;
+    if(s.logo) document.querySelectorAll('.slogo').forEach(i=>{i.src=s.logo;i.style.display='inline-block';});
+    isM = !!s.maint;
+    document.getElementById('maintScreen').style.display = (isM && !isAdmIn) ? 'flex' : 'none';
+  }
+});
+
+db.ref('courses').on('value', snap => {
+  const val = snap.val();
+  if(val){ courses = Object.values(val); }
+  else {
+    courses = [
+      {id:1,gr:'1',tit:'باقة الصف الأول الإعدادي',pr:150,free:false,post:'',vid:'',q:'من موحد القطرين عام 3200 ق.م؟',opts:['الملك مينا','الملك خوفو'],ans:0},
+      {id:2,gr:'2',tit:'باقة الصف الثاني الإعدادي',pr:150,free:false,post:'',vid:'',q:'الحرفة السائدة في البادية قبل الإسلام:',opts:['الرعي','الزراعة'],ans:0},
+      {id:3,gr:'3',tit:'باقة الصف الثالث الإعدادي',pr:200,free:false,post:'',vid:'',q:'انتصر العثمانيون على المماليك 1516م في:',opts:['مرج دابق','الريدانية'],ans:0}
+    ];
+    courses.forEach(c => db.ref('courses/'+c.id).set(c));
+  }
+  renC(); renAdmC();
+});
+
+db.ref('codes').on('value', snap => {
+  const val = snap.val();
+  if(val){ codes = Object.values(val); }
+  else {
+    ['HALA-101','HALA-202','HALA-303','HALA-404','HALA-505'].forEach(c => db.ref('codes/'+c).set({c,u:false,by:''}));
+  }
+  renCds();
+});
+
+db.ref('students').on('value', snap => {
+  const val = snap.val();
+  allSt = val ? Object.values(val) : [];
+  if(curSt){
+    const fresh = allSt.find(x=>x.ph===curSt.ph);
+    if(fresh){ curSt = fresh; localStorage.setItem('h_st_session', JSON.stringify(curSt)); updSt(); renC(); }
+  }
+  renAdmS();
+});
+
+db.ref('tickets').on('value', snap => {
+  const val = snap.val();
+  tks = val ? Object.entries(val).map(([k,v])=>({...v, key:k})) : [];
+  renSp();
+});
+
 document.addEventListener('visibilitychange',()=>{if(document.hidden)document.getElementById('focusShield').style.display='flex';});
 function openM(id){document.getElementById(id).style.display='flex';}
 function closeM(id){document.getElementById(id).style.display='none';}
 function goSec(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
 function norm(p){return p.replace(/\s+/g,'').replace(/^\+20/,'0').replace(/^20/,'0');}
+
+function smartAuthClick(){
+  if(isAdmIn){ openAdmDash(); return; }
+  openM('authModal');
+}
+
 function renC(g='all'){
   const grid=document.getElementById('cGrid'),list=g==='all'?courses:courses.filter(x=>x.gr===g),gn={'1':'أولى إعدادي','2':'تانية إعدادي','3':'تالتة إعدادي'};
   grid.innerHTML=list.length?list.map(c=>{
@@ -111,62 +178,104 @@ function askB(){
   if(l.includes('سعر')||l.includes('كود')||l.includes('اشتراك'))r='اشترك ببطاقة الشحن أو حول للدعم الفني وهيتم تفعيل باقتك فوراً.';
   else{
     const info=curSt?curSt.nm+' ('+curSt.ph+')':'زائر';
-    tks.unshift({st:info,q,t:new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'})});localStorage.setItem('h_tks',JSON.stringify(tks));
+    db.ref('tickets').push({st:info,q,t:new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'})});
     const sl=String.fromCharCode(47),wa='https:'+sl+sl+'wa.me'+sl+'2'+supPh+'?text='+encodeURIComponent('سؤال من المنصة:\n'+info+'\n'+q);
     r='هيتم تحويلك للدعم الفني دلوقتي، أو تواصل مباشرة:<br><a href="'+wa+'" target="_blank" style="color:var(--gold2);font-weight:700;">فتح واتساب الدعم الفني 📲</a>';
   }
   setTimeout(()=>{m.innerHTML+='<div class="mbot">'+r+'</div>';m.scrollTop=m.scrollHeight;},300);
 }
 function swAuth(m){document.getElementById('tLog').classList.toggle('active',m==='log');document.getElementById('tReg').classList.toggle('active',m==='reg');document.getElementById('logBox').style.display=m==='log'?'block':'none';document.getElementById('regBox').style.display=m==='reg'?'block':'none';}
+
 function doReg(){
   const nm=document.getElementById('rNm').value.trim(),ph=norm(document.getElementById('rPh').value.trim()),pph=norm(document.getElementById('rPPh').value.trim()),gov=document.getElementById('rGov').value.trim(),cen=document.getElementById('rCen').value.trim(),vil=document.getElementById('rVil').value.trim(),gr=document.getElementById('rGr').value,pw=document.getElementById('rPw').value.trim();
   if(nm.split(' ').length<3||!ph||!pph||!gov||!cen||!vil){alert('أكمل جميع البيانات والاسم رباعي');return;}
   if(pw.length<6){alert('كلمة المرور 6 أحرف على الأقل');return;}
-  let all=JSON.parse(localStorage.getItem('h_all'))||[];if(all.find(x=>x.ph===ph)){alert('الرقم مسجل مسبقاً');return;}
-  curSt={nm,ph,pph,gov,cen,vil,gr,pw,unl:[],sc:[],lvl:'منتظم جديد'};all.push(curSt);localStorage.setItem('h_all',JSON.stringify(all));localStorage.setItem('h_st',JSON.stringify(curSt));
-  closeM('authModal');updSt();renC();alert('تم حفظ حسابك بنجاح 🎉');
+  if(allSt.find(x=>x.ph===ph)){alert('الرقم مسجل مسبقاً، قم بتسجيل الدخول');swAuth('log');return;}
+  curSt={nm,ph,pph,gov,cen,vil,gr,pw,unl:[],sc:[],lvl:'منتظم جديد'};
+  db.ref('students/'+ph).set(curSt);
+  localStorage.setItem('h_st_session',JSON.stringify(curSt));
+  closeM('authModal');updSt();renC();alert('تم حفظ حسابك أونلاين بنجاح 🎉');
 }
+
 function doLogin(){
   const ph=norm(document.getElementById('lPh').value.trim()),pw=document.getElementById('lPw').value.trim();
   if(ph===dev.ph&&pw===dev.pw){closeM('authModal');document.getElementById('maintScreen').style.display='none';document.getElementById('mStat').innerText=isM?'متوقفة (صيانة) 🔴':'شغالة 🟢';openM('devModal');return;}
-  if(ph===norm(adm.ph)&&pw===adm.pw){closeM('authModal');document.getElementById('maintScreen').style.display='none';document.getElementById('aPhSet').value=adm.ph;document.getElementById('aPwSet').value=adm.pw;document.getElementById('aWaSet').value=supPh;renAdmC();renCds();renAdmS();renSp();openM('adminModal');return;}
-  let all=JSON.parse(localStorage.getItem('h_all'))||[],f=all.find(x=>x.ph===ph&&x.pw===pw);
-  if(f){curSt=f;localStorage.setItem('h_st',JSON.stringify(curSt));closeM('authModal');updSt();renC();}else alert('بيانات الدخول غير صحيحة');
+  if(ph===norm(adm.ph)&&pw===adm.pw){localStorage.setItem('h_adm_session','1');isAdmIn=true;closeM('authModal');openAdmDash();return;}
+  const f=allSt.find(x=>x.ph===ph&&x.pw===pw);
+  if(f){curSt=f;localStorage.setItem('h_st_session',JSON.stringify(curSt));closeM('authModal');updSt();renC();}else alert('بيانات الدخول غير صحيحة');
 }
-function syncSt(){localStorage.setItem('h_st',JSON.stringify(curSt));let all=JSON.parse(localStorage.getItem('h_all'))||[],i=all.findIndex(x=>x.ph===curSt.ph);if(i>-1)all[i]=curSt;localStorage.setItem('h_all',JSON.stringify(all));}
+
+function openAdmDash(){
+  document.getElementById('maintScreen').style.display='none';
+  document.getElementById('authBtn').innerText='لوحة تحكمي ⚙️';
+  document.getElementById('aPhSet').value=adm.ph;document.getElementById('aPwSet').value=adm.pw;document.getElementById('aWaSet').value=supPh;
+  openM('adminModal');
+}
+function outAdm(){localStorage.removeItem('h_adm_session');isAdmIn=false;document.getElementById('authBtn').innerText='تسجيل الدخول / حساب جديد 👤';closeM('adminModal');}
+
 function updSt(){
-  if(!curSt)return;document.getElementById('authBtn').innerText='حسابي: '+curSt.nm.split(' ')[0]+' 👤';
-  const sc=curSt.sc.length?curSt.sc.map(s=>'<li>'+s.c+': <b>'+s.s+'</b></li>').join(''):'<li>لا توجد امتحانات محلولة بعد</li>';
+  if(isAdmIn){document.getElementById('authBtn').innerText='لوحة تحكمي ⚙️';return;}
+  if(!curSt)return;
+  document.getElementById('authBtn').innerText='حسابي: '+curSt.nm.split(' ')[0]+' 👤';
+  const sc=curSt.sc&&curSt.sc.length?curSt.sc.map(s=>'<li>'+s.c+': <b>'+s.s+'</b></li>').join(''):'<li>لا توجد امتحانات محلولة بعد</li>';
   document.getElementById('stDash').innerHTML='<div style="display:flex;justify-content:space-between;margin-bottom:10px;"><h3 style="color:var(--gold2);">'+curSt.nm+'</h3><button class="mini" style="background:var(--red);" onclick="outSt()">خروج</button></div><ul style="padding-right:18px;font-size:13px;">'+sc+'</ul>';
 }
-function outSt(){localStorage.removeItem('h_st');curSt=null;document.getElementById('authBtn').innerText='تسجيل الدخول / حساب جديد 👤';document.getElementById('stDash').innerHTML='<p style="text-align:center;color:var(--mut);font-size:13px;">سجل دخولك لعرض تقريرك.</p>';renC();}
+function outSt(){localStorage.removeItem('h_st_session');curSt=null;document.getElementById('authBtn').innerText='تسجيل الدخول / حساب جديد 👤';document.getElementById('stDash').innerHTML='<p style="text-align:center;color:var(--mut);font-size:13px;">سجل دخولك لعرض تقريرك.</p>';renC();}
+
 function openPay(id){if(!curSt){alert('سجل دخولك أولاً');openM('authModal');return;}selId=id;const c=courses.find(x=>x.id===id);document.getElementById('pTitle').innerText=c.tit+' ('+c.pr+' جنيه)';document.getElementById('wDisp').innerText=supPh;openM('payModal');}
 function useCode(){
-  const v=document.getElementById('cInp').value.trim().toUpperCase(),f=codes.find(x=>x.c===v&&!x.u);if(!f){alert('كود غير صحيح أو مستخدم');return;}
-  f.u=true;f.by=curSt.nm;localStorage.setItem('h_cds',JSON.stringify(codes));if(!curSt.unl.includes(selId))curSt.unl.push(selId);syncSt();closeM('payModal');renC();alert('تم التفعيل بنجاح 🎉');
+  const v=document.getElementById('cInp').value.trim().toUpperCase(),f=codes.find(x=>x.c===v&&!x.u);
+  if(!f){alert('كود غير صحيح أو تم استخدامه من قبل');return;}
+  db.ref('codes/'+f.c).update({u:true,by:curSt.nm});
+  if(!curSt.unl)curSt.unl=[];
+  if(!curSt.unl.includes(selId))curSt.unl.push(selId);
+  db.ref('students/'+curSt.ph).update({unl:curSt.unl});
+  closeM('payModal');alert('تم التفعيل بنجاح أونلاين 🎉');
 }
 function sendPayWA(){const c=courses.find(x=>x.id===selId),sl=String.fromCharCode(47);window.open('https:'+sl+sl+'wa.me'+sl+'2'+supPh+'?text='+encodeURIComponent('تفعيل باقة:\n'+curSt.nm+'\n'+c.tit+' ('+c.pr+' ج)'),'_blank');}
+
 function openP(id){if(!curSt){openM('authModal');return;}selId=id;const c=courses.find(x=>x.id===id);document.getElementById('plTitle').innerText=c.tit;document.getElementById('vFrame').src=c.vid||'';document.getElementById('qBox').style.display='none';openM('playModal');const wm=document.getElementById('wmTxt');wm.innerText=curSt.nm+' - '+curSt.ph;wmT=setInterval(()=>{wm.style.top=Math.floor(Math.random()*70+5)+'%';wm.style.left=Math.floor(Math.random()*50+5)+'%';},3000);}
 function closeP(){document.getElementById('vFrame').src='';clearInterval(wmT);closeM('playModal');}
 function openQ(){const c=courses.find(x=>x.id===selId),q=document.getElementById('qBox');q.style.display='block';q.innerHTML='<p style="font-weight:700;margin-bottom:8px;">'+c.q+'</p>'+c.opts.map((o,i)=>'<label style="display:block;margin-bottom:6px;"><input type="radio" name="qo" value="'+i+'"> '+o+'</label>').join('')+'<button class="bfull" style="background:var(--green);color:#fff;margin-top:8px;" onclick="subQ()">تسليم ✅</button>';}
-function subQ(){const s=document.querySelector('input[name="qo"]:checked');if(!s)return;const c=courses.find(x=>x.id===selId),ok=parseInt(s.value)===c.ans;curSt.lvl=ok?'ممتاز 🌟':'يحتاج متابعة ⚠️';curSt.sc.push({c:c.tit,s:ok?'10/10':'4/10'});syncSt();updSt();document.getElementById('qBox').innerHTML='<b style="color:'+(ok?'var(--green)':'var(--red)')+'">'+(ok?'إجابة صحيحة 10/10 ✔':'خطأ ❌ الصح: '+c.opts[c.ans])+'</b>';}
-function getParent(){const ph=norm(document.getElementById('pSearch').value.trim()),all=JSON.parse(localStorage.getItem('h_all'))||[],st=all.find(x=>x.ph===ph||x.pph===ph);document.getElementById('pRes').innerHTML=st?'<div style="background:var(--bg);padding:12px;border-radius:8px;"><b>'+st.nm+'</b><br>المستوى: '+st.lvl+'<br>الدرجات: '+st.sc.map(x=>x.c+' ('+x.s+')').join(' | ')+'</div>':'<p style="color:var(--red);">لا يوجد طالب بهذا الرقم</p>';}
+function subQ(){
+  const s=document.querySelector('input[name="qo"]:checked');if(!s)return;
+  const c=courses.find(x=>x.id===selId),ok=parseInt(s.value)===c.ans;
+  const lvl=ok?'ممتاز 🌟':'يحتاج متابعة ⚠️';
+  if(!curSt.sc)curSt.sc=[];
+  curSt.sc.push({c:c.tit,s:ok?'10/10':'4/10'});
+  db.ref('students/'+curSt.ph).update({lvl,sc:curSt.sc});
+  document.getElementById('qBox').innerHTML='<b style="color:'+(ok?'var(--green)':'var(--red)')+'">'+(ok?'إجابة صحيحة 10/10 ✔':'خطأ ❌ الصح: '+c.opts[c.ans])+'</b>';
+}
+
+function getParent(){const ph=norm(document.getElementById('pSearch').value.trim()),st=allSt.find(x=>x.ph===ph||x.pph===ph);document.getElementById('pRes').innerHTML=st?'<div style="background:var(--bg);padding:12px;border-radius:8px;"><b>'+st.nm+'</b><br>المستوى: '+st.lvl+'<br>الدرجات: '+(st.sc?st.sc.map(x=>x.c+' ('+x.s+')').join(' | '):'-')+'</div>':'<p style="color:var(--red);">لا يوجد طالب بهذا الرقم</p>';}
 function swAdm(id,b){document.querySelectorAll('#adminModal .tab').forEach(t=>t.classList.remove('active'));b.classList.add('active');['mC','aC','cdT','stT','spT','setT'].forEach(x=>document.getElementById('adm_'+x).style.display=x===id?'block':'none');}
-function renAdmC(){const gn={'1':'أولى','2':'تانية','3':'تالتة'};document.getElementById('admCList').innerHTML='<table><tr><th>الباقة</th><th>الصف</th><th>السعر</th><th>تحكم</th></tr>'+courses.map((c,i)=>'<tr><td>'+c.tit+'</td><td>'+gn[c.gr]+'</td><td>'+c.pr+' ج</td><td><button class="mini" style="background:var(--gold);color:#000;" onclick="edPr('+i+')">سعر</button> <button class="mini" style="background:var(--red);" onclick="delC('+i+')">حذف</button></td></tr>').join('')+'</table>';}
-function edPr(i){const p=prompt('السعر الجديد:',courses[i].pr);if(p!==null&&!isNaN(parseInt(p))){courses[i].pr=parseInt(p);courses[i].free=parseInt(p)===0;localStorage.setItem('h_crs',JSON.stringify(courses));renAdmC();renC();}}
-function delC(i){if(confirm('حذف الباقة؟')){courses.splice(i,1);localStorage.setItem('h_crs',JSON.stringify(courses));renAdmC();renC();}}
-function addC(){const tit=document.getElementById('nTit').value.trim(),gr=document.getElementById('nGr').value,pr=parseInt(document.getElementById('nPr').value)||0,fi=document.getElementById('nPost'),sl=String.fromCharCode(47);let drv=document.getElementById('nDrv').value.trim();if(!tit)return;if(drv.includes('google.com')&&drv.includes(sl+'view'))drv=drv.replace(sl+'view',sl+'preview');const sv=(p)=>{courses.push({id:Date.now(),gr,tit,pr,free:pr===0,post:p,vid:drv,q:'سؤال تطبيقي: '+tit,opts:['الإجابة الصحيحة','الإجابة الثانية'],ans:0});localStorage.setItem('h_crs',JSON.stringify(courses));renAdmC();renC();alert('تم النشر 🎉');};if(fi.files&&fi.files[0]){const r=new FileReader();r.onload=e=>sv(e.target.result);r.readAsDataURL(fi.files[0]);}else sv('');}
-function genCodes(n){for(let i=0;i<n;i++)codes.unshift({c:'HALA-'+Math.floor(1000+Math.random()*9000),u:false,by:''});localStorage.setItem('h_cds',JSON.stringify(codes));renCds();}
+function renAdmC(){const gn={'1':'أولى','2':'تانية','3':'تالتة'};document.getElementById('admCList').innerHTML='<table><tr><th>الباقة</th><th>الصف</th><th>السعر</th><th>تحكم</th></tr>'+courses.map(c=>'<tr><td>'+c.tit+'</td><td>'+gn[c.gr]+'</td><td>'+c.pr+' ج</td><td><button class="mini" style="background:var(--gold);color:#000;" onclick="edPr('+c.id+','+c.pr+')">سعر</button> <button class="mini" style="background:var(--red);" onclick="delC('+c.id+')">حذف</button></td></tr>').join('')+'</table>';}
+function edPr(id,oldP){const p=prompt('السعر الجديد:',oldP);if(p!==null&&!isNaN(parseInt(p))){db.ref('courses/'+id).update({pr:parseInt(p),free:parseInt(p)===0});}}
+function delC(id){if(confirm('حذف الباقة نهائياً لكل الطلاب؟')){db.ref('courses/'+id).remove();}}
+
+function addC(){
+  const tit=document.getElementById('nTit').value.trim(),gr=document.getElementById('nGr').value,pr=parseInt(document.getElementById('nPr').value)||0,fi=document.getElementById('nPost'),sl=String.fromCharCode(47);
+  const q=document.getElementById('nQ').value.trim()||('سؤال تطبيقي: '+tit),a1=document.getElementById('nA1').value.trim()||'الإجابة الصحيحة',a2=document.getElementById('nA2').value.trim()||'الإجابة الثانية';
+  let drv=document.getElementById('nDrv').value.trim();if(!tit){alert('اكتب اسم الباقة أو الحصة');return;}
+  if(drv.includes('google.com')&&drv.includes(sl+'view'))drv=drv.replace(sl+'view',sl+'preview');
+  const sv=(p)=>{
+    const id=Date.now();
+    db.ref('courses/'+id).set({id,gr,tit,pr,free:pr===0,post:p,vid:drv,q,opts:[a1,a2],ans:0});
+    alert('تم النشر أونلاين لكل الطلاب فوراً 🎉');
+  };
+  if(fi.files&&fi.files[0]){const r=new FileReader();r.onload=e=>sv(e.target.result);r.readAsDataURL(fi.files[0]);}else sv('');
+}
+
+function genCodes(n){for(let i=0;i<n;i++){const c='HALA-'+Math.floor(1000+Math.random()*9000);db.ref('codes/'+c).set({c,u:false,by:''});}}
 function renCds(){document.getElementById('cList').innerHTML='<table><tr><th>الكود</th><th>الحالة</th><th>المستخدم</th></tr>'+codes.map(x=>'<tr><td><span class="cpill">'+x.c+'</span></td><td style="color:'+(x.u?'var(--red)':'var(--green)')+'">'+(x.u?'مستخدم':'متاح')+'</td><td>'+(x.by||'-')+'</td></tr>').join('')+'</table>';}
 function printCards(){const avail=codes.filter(x=>!x.u);if(!avail.length){alert('ولد أكواد جديدة أولاً');return;}const w=window.open('','_blank');w.document.write('<html dir="rtl"><body style="font-family:Arial;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px;">'+avail.map(x=>'<div style="border:2px dashed #000;padding:15px;border-radius:10px;text-align:center;"><h3>منصة مس هالة زين 🏛️</h3><p>بطاقة شحن كورس التاريخ</p><h2 style="background:#eee;padding:8px;letter-spacing:2px;">'+x.c+'</h2></div>').join('')+'</body></html>');w.document.close();w.print();}
-function renAdmS(){const all=JSON.parse(localStorage.getItem('h_all'))||[];document.getElementById('admSList').innerHTML=all.length?'<table><tr><th>الاسم</th><th>العنوان</th><th>ولي الأمر</th><th>تقرير</th></tr>'+all.map((s,i)=>'<tr><td>'+s.nm+'</td><td>'+s.gov+'-'+s.cen+'</td><td>'+s.pph+'</td><td><button class="mini" onclick="waP('+i+')">واتساب</button></td></tr>').join('')+'</table>':'<p>لا يوجد طلاب</p>';}
-function waP(i){const all=JSON.parse(localStorage.getItem('h_all'))||[],s=all[i],sl=String.fromCharCode(47);window.open('https:'+sl+sl+'wa.me'+sl+'2'+s.pph+'?text='+encodeURIComponent('تقرير منصة مس هالة زين:\nالطالب: '+s.nm+'\nالتقييم: '+s.lvl),'_blank');}
-function delTk(i){tks.splice(i,1);localStorage.setItem('h_tks',JSON.stringify(tks));renSp();}
-function renSp(){document.getElementById('spList').innerHTML=tks.length?tks.map((t,i)=>'<div style="background:var(--bg);padding:8px;margin-bottom:6px;border-radius:6px;"><b>'+t.st+'</b>: '+t.q+' <button class="mini" style="background:var(--red);" onclick="delTk('+i+')">حذف</button></div>').join(''):'<p>لا توجد رسائل</p>';}
-function upLogo(inp){if(inp.files&&inp.files[0]){const r=new FileReader();r.onload=e=>{cLogo=e.target.result;localStorage.setItem('h_lg',cLogo);document.querySelectorAll('.slogo').forEach(i=>{i.src=cLogo;i.style.display='inline-block';});alert('تم تغيير اللوجو ✅');};r.readAsDataURL(inp.files[0]);}}
-function saveSet(){const p=norm(document.getElementById('aPhSet').value.trim()),w=document.getElementById('aPwSet').value.trim(),wa=norm(document.getElementById('aWaSet').value.trim());if(p&&w){adm={ph:p,pw:w};localStorage.setItem('h_adm',JSON.stringify(adm));}if(wa){supPh=wa;localStorage.setItem('h_wa',supPh);}alert('تم الحفظ ✅');}
-function togMaint(){isM=!isM;localStorage.setItem('h_m',isM?'1':'0');document.getElementById('mStat').innerText=isM?'متوقفة (صيانة) 🔴':'شغالة 🟢';alert('تم التحديث');}
-renC();updSt();
+function renAdmS(){document.getElementById('admSList').innerHTML=allSt.length?'<table><tr><th>الاسم</th><th>العنوان</th><th>ولي الأمر</th><th>تقرير</th></tr>'+allSt.map((s,i)=>'<tr><td>'+s.nm+'</td><td>'+s.gov+'-'+s.cen+'</td><td>'+s.pph+'</td><td><button class="mini" onclick="waP('+i+')">واتساب</button></td></tr>').join('')+'</table>':'<p>لا يوجد طلاب</p>';}
+function waP(i){const s=allSt[i],sl=String.fromCharCode(47);window.open('https:'+sl+sl+'wa.me'+sl+'2'+s.pph+'?text='+encodeURIComponent('تقرير منصة مس هالة زين:\nالطالب: '+s.nm+'\nالتقييم: '+s.lvl),'_blank');}
+function renSp(){document.getElementById('spList').innerHTML=tks.length?tks.map(t=>'<div style="background:var(--bg);padding:8px;margin-bottom:6px;border-radius:6px;"><b>'+t.st+'</b>: '+t.q+' <button class="mini" style="background:var(--red);" onclick="db.ref(\'tickets/'+t.key+'\').remove()">حذف</button></div>').join(''):'<p>لا توجد رسائل</p>';}
+function upLogo(inp){if(inp.files&&inp.files[0]){const r=new FileReader();r.onload=e=>{db.ref('settings/logo').set(e.target.result);alert('تم تحديث اللوجو أونلاين لكل الطلاب ✅');};r.readAsDataURL(inp.files[0]);}}
+function saveSet(){const p=norm(document.getElementById('aPhSet').value.trim()),w=document.getElementById('aPwSet').value.trim(),wa=norm(document.getElementById('aWaSet').value.trim());if(p&&w)db.ref('settings/adm').set({ph:p,pw:w});if(wa)db.ref('settings/supPh').set(wa);alert('تم الحفظ أونلاين ✅');}
+function togMaint(){isM=!isM;db.ref('settings/maint').set(isM);document.getElementById('mStat').innerText=isM?'متوقفة (صيانة) 🔴':'شغالة 🟢';alert('تم التحديث أونلاين');}
+updSt();
 </script>
 </body>
 </html>
